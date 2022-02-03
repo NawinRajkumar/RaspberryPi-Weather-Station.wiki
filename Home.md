@@ -1,8 +1,11 @@
-****# Welcome to the Raspberry Pi-Weather-Station.****
+## Raspberry Pi-Weather-Station.
+
+
 In this project we are gonna see how an weather monitoring can be done using a Raspberry Pi.
 
 
-**ThingSpeak API**
+## ThingSpeak API.
+
 Thingspeak API is a API which provides in built functions for weather monitoring and analysis. You need to login on MATAB for logging in Thingspeak API.
 
 
@@ -18,11 +21,13 @@ Thingspeak API is a API which provides in built functions for weather monitoring
 The connections are made as shown in the figure below,
 
 
-![Circuit Diagram](https://circuitdigest.com/fullimage?i=circuitdiagram_mic/Raspberry-pi-weather-station-circuit-diagram.png)
+![Circuit Diagram](https://circuitdigest.com/sites/default/files/circuitdiagram_mic/Raspberry-pi-weather-station-circuit-diagram.png)
 
 Upload the code in Raspberry Pi, Use your own key.
 
-Thank You 
+![Graph](https://circuitdigest.com/sites/default/files/inlineimages/Raspberry-pi-weather-station-humidity-temperature-pressure-charts.png)
+
+**Thank You** 
 
 
 
